@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="IMG.6500.gif" width="100%" alt="Dayveloper">
+<img src="IMG_6500.gif" width="100%" alt="Dayveloper">
 
 <a href="https://github.com/dayveloperr">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Dayanis+-+Desarrolladora+y+Dise%C3%B1adora+Web;Landing+pages+%2F+Sitios+para+negocios;Dise%C3%B1o%2C+tecnolog%C3%ADa+y+funcionalidad" alt="Dayanis, desarrolladora y diseñadora web">
@@ -21,16 +21,16 @@
 
 ## Esta soy yo
 
-Hola, soy **Day**, informática, desarrolladora y diseñadora web.
-Diseño y desarrollo web adaptado a cada necesidad.
+Hola, soy **Day**,estudiante de ingeniería en ciencias informáticas, desarrolladora y diseñadora web.
 
-- 💻 Creo **landing pages**, **sitios web para negocios** y **tiendas en línea**.
+
+- 💻 Creo **landing pages**, **sitios web para negocios**, **tiendas en línea** y **más**
 - 🎨 Hago **rediseños, mejoras y mantenimiento** de sitios web.
 - 💜 Integro diseño, tecnología y funcionalidad en cada proyecto.
 
 ## Proyectos
 
-- 🏡 **[Blue Horizon Properties](https://propertiesbluehorizon.com)**: sitio de una inmobiliaria en La Habana, diseñado y desarrollado completamente por mí.
+- 🏡 **[Blue Horizon Properties](https://propertiesbluehorizon.com)**: sitio de una inmobiliaria, diseñado y desarrollado completamente por mí.
 
 <div align="center">
 
@@ -40,11 +40,9 @@ Diseño y desarrollo web adaptado a cada necesidad.
 
 <br>
 
-También: diseño responsive y SEO.
+
 
 <br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A1A4A,100:F9A8D4&height=100&section=footer" width="100%" alt="">
 
 <sub>Hecho con cariño · Dayveloper</sub>
 
