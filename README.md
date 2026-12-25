@@ -19,7 +19,7 @@
 
 ---
 
-## Esta soy yo
+## Sobre mí 👩🏻‍💻
 
 Hola, soy **Day**,estudiante de ingeniería en ciencias informáticas, desarrolladora y diseñadora web.
 
@@ -34,7 +34,7 @@ Hola, soy **Day**,estudiante de ingeniería en ciencias informáticas, desarroll
 
 <div align="center">
 
-## Tecnologías que uso
+## Tecnologías que uso 📊
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,supabase,mongodb,github,figma,vercel,vscode&perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Node.js, Supabase, MongoDB, GitHub, Figma, Vercel, VS Code">
 
@@ -44,6 +44,6 @@ Hola, soy **Day**,estudiante de ingeniería en ciencias informáticas, desarroll
 
 <br>
 
-<sub>Hecho con cariño · Dayveloper</sub>
+<sub>Hecho con cariño · @dayveloperr</sub>
 
 </div>
