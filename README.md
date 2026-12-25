@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" width="100%" alt="Dayveloper">
+<img src="banner.gif" width="100%" alt="Dayveloper">
 
 <a href="https://github.com/dayveloperr">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Dayanis+-+Desarrolladora+y+Dise%C3%B1adora+Web;Landing+pages+%2F+Sitios+para+negocios;Dise%C3%B1o%2C+tecnolog%C3%ADa+y+funcionalidad" alt="Dayanis, desarrolladora y diseñadora web">
@@ -13,15 +13,16 @@
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=kline-gif&style=flat&color=2A1A4A&label=visitas" alt="visitas al perfil">
+<img src="https://komarev.com/ghpvc/?username=dayveloperr&style=flat&color=2A1A4A&label=visitas" alt="visitas al perfil">
 
 </div>
 
 ---
 
-## Esta soy yo 👩🏻‍💻
+## Esta soy yo
 
 Hola, soy **Day**, informática, desarrolladora y diseñadora web.
+Diseño y desarrollo web adaptado a cada necesidad.
 
 - 💻 Creo **landing pages**, **sitios web para negocios** y **tiendas en línea**.
 - 🎨 Hago **rediseños, mejoras y mantenimiento** de sitios web.
@@ -39,7 +40,11 @@ Hola, soy **Day**, informática, desarrolladora y diseñadora web.
 
 <br>
 
+También: diseño responsive y SEO.
+
 <br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A1A4A,100:F9A8D4&height=100&section=footer" width="100%" alt="">
 
 <sub>Hecho con cariño · Dayveloper</sub>
 
