@@ -26,7 +26,7 @@ Hola, soy **Day**,estudiante de ingeniería en ciencias informáticas, desarroll
 
 - 💻 Creo **landing pages**, **sitios web para negocios**, **tiendas en línea** y **más**
 - 🎨 Hago **rediseños, mejoras y mantenimiento** de sitios web.
-- 💜 Integro diseño, tecnología y funcionalidad en cada proyecto.
+- 💜 Integro **diseño, tecnología y funcionalidad** en cada proyecto.
 
 ## Proyectos 🗂️
 
