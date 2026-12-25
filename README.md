@@ -28,13 +28,13 @@ Hola, soy **Day**,estudiante de ingeniería en ciencias informáticas, desarroll
 - 🎨 Hago **rediseños, mejoras y mantenimiento** de sitios web.
 - 💜 Integro diseño, tecnología y funcionalidad en cada proyecto.
 
-## Proyectos
+## Proyectos 🗂️
 
 - 🏡 **[Blue Horizon Properties](https://propertiesbluehorizon.com)**: sitio de una inmobiliaria, diseñado y desarrollado completamente por mí.
 
 <div align="center">
 
-## Tecnologías que uso 📊
+## Tecnologías que uso 🌐
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,supabase,mongodb,github,figma,vercel,vscode&perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Node.js, Supabase, MongoDB, GitHub, Figma, Vercel, VS Code">
 
