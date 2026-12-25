@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.gif" width="100%" alt="Dayveloper">
+<img src="IMG.6500.gif" width="100%" alt="Dayveloper">
 
 <a href="https://github.com/dayveloperr">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Dayanis+-+Desarrolladora+y+Dise%C3%B1adora+Web;Landing+pages+%2F+Sitios+para+negocios;Dise%C3%B1o%2C+tecnolog%C3%ADa+y+funcionalidad" alt="Dayanis, desarrolladora y diseñadora web">
